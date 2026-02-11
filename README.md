@@ -20,41 +20,47 @@ This project demonstrates a food ordering interface with an interactive menu, pr
 
 ---
 
-
 ## 🧰 Technology Stack
 
-- **HTML** – Structure of the website  
-- **CSS** – Styling and layout design  
-- **Bootstrap** – Responsive grid system and UI components  
-- **JavaScript** – Dynamic modal content handling  
-- **Font Awesome** – Social media and UI icons  
-- **Google Fonts** – Typography styling
+| Technology | Purpose |
+|-----------|---------|
+| **HTML** | Website structure |
+| **CSS** | Styling and layout design |
+| **Bootstrap** | Responsive grid and UI components |
+| **JavaScript** | Dynamic modal content handling |
+| **Font Awesome** | Social media and UI icons |
+| **Google Fonts** | Typography styling |
 
 ---
 
+
+
 ## 📁 Project Structure
+
+```
 food-munch-website/
 │
 ├── index.html      # Main webpage
 ├── index.css       # Stylesheet
 └── README.md       # Project documentation
+```
 
 ---
 
 ## 🎨 UI Highlights
 
-- ✨ Gradient buttons
-- ✨ Rounded feature cards
-- ✨ Animated food menu modal
-- ✨ Mobile-friendly responsive design
-- ✨ Clean typography and spacing
+✨ Gradient buttons  
+✨ Rounded feature cards  
+✨ Animated food menu modal  
+✨ Mobile-friendly responsive design  
+✨ Clean typography and spacing  
 
 ---
 
 ## 💡 Future Improvements
 
-- 🔹 Add shopping cart functionality
-- 🔹 Connect to backend for real orders
-- 🔹 User login & authentication
-- 🔹 Online payment gateway
-- 🔹 Admin dashboard to manage menu
+🔹 Add cart functionality  
+🔹 Connect to backend for real orders  
+🔹 User login & authentication  
+🔹 Online payment gateway  
+🔹 Admin dashboard to manage menu  
